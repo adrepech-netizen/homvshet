@@ -1,0 +1,79 @@
+/* Estilo general */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f7f6;
+  color: #333;
+  padding: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+h1 {
+  color: #005a9c;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
+
+/* Controles (Botones) */
+.controles {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+button {
+  font-size: 16px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: bold;
+}
+
+#btn-homo {
+  background-color: #007bff;
+  color: white;
+}
+
+#btn-homo:hover {
+  background-color: #0056b3;
+}
+
+#btn-hetero {
+  background-color: #dc3545;
+  color: white;
+}
+
+#btn-hetero:hover {
+  background-color: #a71d2a;
+}
+
+/* Gráfico y explicación */
+#grafico {
+  width: 100%;
+  height: 450px;
+  margin-top: 20px;
+}
+
+#explicacion {
+  font-size: 1em;
+  color: #555;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 5px;
+  margin-top: 20px;
+  text-align: left;
+}

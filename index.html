@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Homocedasticidad vs. Heteroscedasticidad</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="container">
+  <h1>Simulador: Homocedasticidad vs. Heteroscedasticidad</h1>
+  <p>Autor: Dr. Adrián Eduardo Pech Quijano
+  <p>Usa los botones para generar nuevas muestras de datos y observar la diferencia en la dispersión de los errores.</p>
+  
+  <div class="controles">
+    <button id="btn-homo">Generar Datos Homocedásticos</button>
+    <button id="btn-hetero">Generar Datos Heteroscedásticos</button>
+  </div>
+  
+  <div id="grafico"></div>
+  
+  <p id="explicacion">
+    <b>Homocedasticidad:</b> Observa cómo los puntos se distribuyen de manera uniforme alrededor de la línea de regresión. La "banda" de error tiene un ancho constante.
+  </p>
+</div>
+    <script src='https://cdn.plot.ly/plotly-latest.min.js'></script><script  src="./script.js"></script>
+
+  </body>
+  
+</html>
